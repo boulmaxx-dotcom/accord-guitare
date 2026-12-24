@@ -18,7 +18,7 @@
 - Un choc sur la caisse pendant qu'un accord résonne validait le coup suivant. Corrigé par `rise` : les sommets doivent être montés d'au moins 3,5 dB, ou l'attaque être nettement faite de cordes. En Tempo la règle est plus souple, un coup répété vite monte peu.
 - Avancer de deux coups quand un coup semble avoir été manqué (Suivi) : essayé, retiré, il avançait à tort quand on joue irrégulièrement.
 
-**Derniers essais au faux micro** : Attente et Suivi, 92 coups d'accord sur 92 sur cinq morceaux, 15 faux accords sur 15 nommés, aucune avance à tort sur 24 coups entrecoupés de chocs. Tempo, 31 coups sur 32 à 80 à la noire. Réponse environ 0,3 s après le coup pour un accord, 0,25 s pour une note.
+**Derniers essais au faux micro** : Attente et Suivi, 100 coups d'accord sur 100 sur six morceaux, 15 faux accords sur 15 nommés, aucune avance à tort sur 24 coups entrecoupés de chocs. Tempo, 31 coups sur 32 à 80 à la noire. Réponse environ 0,3 s après le coup pour un accord, 0,25 s pour une note.
 
 **Points ouverts**
 
