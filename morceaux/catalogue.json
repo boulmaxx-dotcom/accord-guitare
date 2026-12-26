@@ -1,5 +1,8 @@
 {
  "items": [
-  {"id": "amazing", "t": "Amazing Grace", "lv": "Playlist", "type": "accords", "file": "morceaux/Amazing Grace.json"}
+  {"id": "amazing", "t": "Amazing Grace", "lv": "Playlist", "type": "accords", "file": "morceaux/Amazing Grace.json"},
+  {"id": "father", "t": "Father and Son (Yusuf / Cat Stevens)", "lv": "Playlist", "type": "accords", "file": "morceaux/Father and Son.json"},
+  {"id": "father-facile", "t": "Father and Son, sans barré", "lv": "Playlist", "type": "accords", "file": "morceaux/Father and Son (sans barre).json"},
+  {"id": "drive", "t": "Drive (For Daddy Gene) (Alan Jackson)", "lv": "Playlist", "type": "accords", "file": "morceaux/Drive (For Daddy Gene).json"}
  ]
 }

@@ -1,5 +1,18 @@
 # Journal
 
+## 26 décembre 2026 : « Father and Son » et « Drive (For Daddy Gene) »
+
+**Demande** : ajouter ces deux chansons pour les apprendre. Accords et rythme seulement, pas de paroles (dépôt public, chansons protégées).
+
+- **Father and Son** (Yusuf / Cat Stevens), Sol, 69 à la noire, deux accords par mesure. Sources : laurenbateman.com, heartwoodguitar.com, chordie, relevé automatique de chordu.com. Total 62 mesures, soit 3 min 36 pour un disque de 3 min 40.
+- Le disque a quelques mesures de 5 ou 3 temps en fin de phrase. Le format n'a qu'une mesure par morceau : elles sont écrites à 4 temps, donc **on se décale de quelques temps si on joue avec le disque**.
+- Le deuxième couplet (« G D ») est écrit « G Bm7 » par certaines sources ; retenu Ré, comme le relevé fait sur le son. Une version sans barré remplace aussi les quatre Bm par Ré.
+- **Drive** (Alan Jackson), formes de Sol, 125 à la noire, un accord par mesure. Le disque est en Si : capodastre case 4. Le fichier est sans capodastre, sinon l'écoute attendrait des notes plus hautes. Sources : e-chords, guitartabsexplorer, chordie, chordu. Total 121 mesures, 3 min 52 pour 4 min 02 : introduction et fin raccourcies.
+- Refrain, « Em A C D » : deux transcriptions écrivent « Em C Am D » ; retenu La majeur, entendu par les deux relevés faits sur le son.
+- Rythmes de main droite : versions simples tirées de laurenbateman.com et e-chords, pas le jeu exact du disque.
+
+**Essais au faux micro** : Attente, 39 coups sur 40 et 24 sur 24, aucune avance à tort, 8 faux accords sur 8 nommés. Tempo, 24 sur 24 (Father and Son) et 22 sur 24 (Drive, à 125). Pas vérifié à l'oreille contre les disques.
+
 ## 24 décembre 2026 : première version
 
 **Demande** : le principe d'Accord (piano) pour la guitare, dans un dépôt séparé. Les accords d'abord, les notes aussi.
