@@ -43,7 +43,7 @@ Appli de guitare : accords ou tablature qui défilent, écoute au micro, correct
 - **Dessin** : `draw`, `drawChords`, `drawTab`, `drawNeck`, `mini` ; `fretsOf` et `targetWin` choisissent les cases visibles ; `mir` retourne pour un gaucher, `S.flip` inverse les cordes.
 - **Recevoir** : `midiSong`, `placeNotes` (hauteurs vers cordes et cases, chemin le moins coûteux), `checkSong`, `openGrid`, `loadCatalog`.
 - **Accordeur** : `openTuner`, `tunerFrame` (YIN).
-- **Téléphone** : `applyMode` déplace les réglages dans le menu ☰. Un nouveau réglage va dans `movable` et dans la liste de `applyMode`.
+- **Téléphone** : `applyMode` déplace les réglages dans le menu ☰. Un nouveau réglage va dans `movable` et dans la liste de `applyMode`. La boucle A-B (`#loopSeg`, `loopUi`) reste dans la barre : elle se règle en regardant la partition.
 - **Son**, **réveil de l'audio**, **mise à jour automatique** : repris d'Accord piano. `__BUILD__` est remplacé au déploiement.
 
 ## Écoute
@@ -72,6 +72,7 @@ Il faut Node et Playwright avec Chromium, et `python3 -m http.server 8000` à la
 ```
 node essais/accords.js                          # formes d'accords, grilles, placement ; sans navigateur
 node essais/interface.js                        # tout ce qui se fait sans guitare, imports, accordeur
+node essais/boucle.js                           # boucle A-B : téléphone couché, debout, ordinateur, quatre modes
 node essais/micro.js quatre attente 1           # faux micro : morceau, mode, 1 = faux accords, 2 = bruits
 node essais/micro.js folk tempo 0 .012 24       # … écart entre cordes en secondes, nombre de coups
 ```
