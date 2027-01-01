@@ -40,6 +40,7 @@ Appli de guitare : accords ou tablature qui défilent, écoute au micro, correct
 - **Morceaux** : `LESSONS`, `build`. Tout devient une suite de groupes `G` : `{b, d, ns:[{s,f,m}], ch, up}`. `segs` = accords successifs, `null` pour un morceau de notes.
 - **État** : `S` = réglages, `P` = partie en cours (`pos`, `res[k]` par groupe). Visible dans la console : `guitareDebug`.
 - **Moteur** : `update` (chaque image), `hit` (groupe joué juste), `wrongChord`, `wrongNote`, `skipBefore`, `finish` (bilan). `touchChord` et `touchNote` : jouer à l'écran.
+- **Déplacement** : `dragStart` (glisser), `onWheel` (pavé tactile, molette), `stepMeas` (flèches). Élan : `launch` (doigt ou souris lâchés en mouvement, portée selon la vitesse), `flingStep` (à chaque image), `wheelGain` (pavé tactile amplifié quand il va vite). `fling` est annulé par `seek`, `setPlaying` et `stopDemo`.
 - **Dessin** : `draw`, `drawChords`, `drawTab`, `drawNeck`, `mini` ; `fretsOf` et `targetWin` choisissent les cases visibles ; `mir` retourne pour un gaucher, `S.flip` inverse les cordes.
 - **Recevoir** : `midiSong`, `placeNotes` (hauteurs vers cordes et cases, chemin le moins coûteux), `checkSong`, `openGrid`, `loadCatalog`.
 - **Accordeur** : `openTuner`, `tunerFrame` (YIN).
@@ -73,6 +74,7 @@ Il faut Node et Playwright avec Chromium, et `python3 -m http.server 8000` à la
 node essais/accords.js                          # formes d'accords, grilles, placement ; sans navigateur
 node essais/interface.js                        # tout ce qui se fait sans guitare, imports, accordeur
 node essais/boucle.js                           # boucle A-B : téléphone couché, debout, ordinateur, quatre modes
+node essais/elan.js                             # élan du défilement : doigt, souris, pavé tactile ; un seul format : couché, debout ou ordinateur
 node essais/micro.js quatre attente 1           # faux micro : morceau, mode, 1 = faux accords, 2 = bruits
 node essais/micro.js folk tempo 0 .012 24       # … écart entre cordes en secondes, nombre de coups
 ```
